@@ -31,3 +31,12 @@ Travaux réalisés :
 - Serveur DHCP Kea avec sous-réseau, pool et réservation par adresse MAC
 - Observation du cycle DORA avec Wireshark
 - Stockage des baux dans MariaDB et interrogation par l'API REST
+
+## 3. TP DNS BIND9
+
+Auteur unique :
+- El Hadji Mamadou Drame KANDJI
+
+Fichiers :
+- Rapport_TP_DNS_BIND9.pdf : rapport à lire
+- Rapport_TP_DNS_BIND9.docx : version Word
